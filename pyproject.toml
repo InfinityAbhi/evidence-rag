@@ -9,7 +9,7 @@ description = "Evaluated hybrid retrieval and citation-grounded generation"
 readme = "README.md"
 requires-python = ">=3.12,<3.14"
 license = "MIT"
-dependencies = ["numpy>=2.2,<3", "torch>=2.6,<3", "sentence-transformers>=5,<6", "rank-bm25>=0.2.2,<0.3", "fastapi>=0.115,<1", "uvicorn>=0.34,<1", "httpx>=0.28,<1"]
+dependencies = ["numpy>=2.2,<3", "torch>=2.6,<3", "sentence-transformers>=5,<7", "rank-bm25>=0.2.2,<0.3", "fastapi>=0.115,<1", "uvicorn>=0.34,<1", "httpx>=0.28,<1"]
 
 [project.scripts]
 evidence_rag = "evidence_rag.cli:main"
