@@ -1,0 +1,42 @@
+{
+  "status": "answered",
+  "mode": "generated",
+  "statements": [
+    {
+      "text": "A service should retry transient failures with exponential backoff.",
+      "citations": [
+        {
+          "chunk_id": "0e2e26a805f9491c48d8",
+          "quote": "Retry transient network errors, rate limits, and server failures with exponential backoff. Limit each task to three attempts. Never retry invalid credentials, malformed input, or unsupported operations."
+        }
+      ]
+    },
+    {
+      "text": "Transient failures should be retried with exponential backoff.",
+      "citations": [
+        {
+          "chunk_id": "0e2e26a805f9491c48d8",
+          "quote": "Retry transient network errors, rate limits, and server failures with exponential backoff. Limit each task to three attempts. Never retry invalid credentials, malformed input, or unsupported operations."
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "chunk": {
+        "id": "0e2e26a805f9491c48d8",
+        "document_id": "retries",
+        "text": "Retry transient network errors, rate limits, and server failures with exponential backoff. Limit each task to three attempts. Never retry invalid credentials, malformed input, or unsupported operations.",
+        "title": "Retry policy",
+        "source": "local:retries",
+        "start": 0,
+        "end": 202
+      },
+      "score": 5.204935073852539,
+      "method": "rerank"
+    }
+  ],
+  "reason": null,
+  "model": "llama3:latest",
+  "question": "How should a service retry transient failures?"
+}
